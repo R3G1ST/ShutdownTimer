@@ -1,0 +1,8 @@
+{
+  "name": "ShutdownTimer",
+  "tagline": "Таймер автоотключения ПК: сон, перезагрузка, гибернация, уведомления с продлением",
+  "description": "Таймер выключения ПК с тремя режимами, действиями (выключение, сон, перезагрузка, гибернация), треем и Windows-уведомлениями с продлением. Python + PyQt6.",
+  "category": "utilities",
+  "icon": "resources/icon.ico",
+  "screenshots": ["docs/screenshots/main_window.png", "docs/screenshots/completed_overlay.png", "docs/screenshots/mini_widget.png"]
+}
